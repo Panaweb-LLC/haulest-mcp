@@ -4,6 +4,8 @@
 
 <h1 align="center"><img src="openai-plugin/assets/icon.svg" alt="" width="28" height="28" align="absmiddle"> Haulest MCP server</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-panaweb-llc-haulest-mcp-8c9b0f83/badge.svg)](https://www.tensorblock.co/mcp/servers/github-panaweb-llc-haulest-mcp-8c9b0f83)
+
 <p align="center">
   <a href="https://haulest.com/mcp"><img alt="Endpoint" src="https://img.shields.io/badge/endpoint-haulest.com%2Fmcp-1A2744"></a>
   <a href="https://modelcontextprotocol.io"><img alt="MCP" src="https://img.shields.io/badge/MCP-Streamable%20HTTP-0b7a75"></a>
